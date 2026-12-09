@@ -72,3 +72,7 @@ python -m binding_layer.demo --llm
 - **Discrepancy threshold.** The fast core has a known 25% bias (no dynamic factor). Gaps in beam utilization beyond 30% are flagged; a change in the completion verdict is always flagged.
 - **Exact budget.** Only the top `exact_budget` plans by fast score are checked exactly. If all of them fail, the layer holds instead of choosing an unchecked plan.
 - **One domain.** The synthesizer's generality (requirement 1 in Section 3.3) is not addressed here; the compiler is pluggable so that it can be.
+
+## License
+
+Copyright 2026 Amal Nair. Licensed under the [Apache License, Version 2.0](LICENSE).

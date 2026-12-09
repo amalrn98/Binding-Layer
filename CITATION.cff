@@ -8,6 +8,7 @@ authors:
     orcid: "https://orcid.org/0009-0004-3136-3127"
 repository-code: "https://github.com/amalrn98/Binding-Layer"
 version: 0.1.0
+license: Apache-2.0
 date-released: 2026-12-09
 keywords:
   - binding layer
