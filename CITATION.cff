@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper it implements."
+title: "binding-layer: reference implementation of the binding layer between language models and world models"
+type: software
+authors:
+  - family-names: Nair
+    given-names: Amal
+    orcid: "https://orcid.org/0009-0004-3136-3127"
+repository-code: "https://github.com/amalrn98/Binding-Layer"
+version: 0.1.0
+date-released: 2026-12-09
+keywords:
+  - binding layer
+  - world models
+  - language models
+  - AI alignment
+  - monitorability
+  - continual learning
+preferred-citation:
+  type: article
+  title: "The Binding Layer: Alignment at the Interface Between Language Models and World Models"
+  authors:
+    - family-names: Nair
+      given-names: Amal
+      orcid: "https://orcid.org/0009-0004-3136-3127"
+  year: 2026
+  month: 12
+  doi: "10.5281/zenodo.25006229"
+  url: "https://doi.org/10.5281/zenodo.25006229"
+  publisher:
+    name: Zenodo
